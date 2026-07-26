@@ -1,0 +1,7 @@
+/* index.css */
+/* This file imports Tailwind's base styles, components, and utilities. */
+/* Tailwind uses these three directives to generate all the CSS classes we use in our app. */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
